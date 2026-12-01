@@ -1,0 +1,21 @@
+
+{
+  "id": "/",
+  "name": "StateSync Continuum",
+  "short_name": "Continuum",
+  "description": "Don't just restore data. Restore the entire working experience.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#edf3f4",
+  "theme_color": "#122b35",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
