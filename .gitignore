@@ -29,3 +29,5 @@ dist-ssr
 # Local backups and reference files
 src/App.backup.jsx
 WebMorph Challenge Overview.png
+# Temporary security script
+server/rotate-key.js
