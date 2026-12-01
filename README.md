@@ -106,6 +106,7 @@ Completed steps, active steps, and workflow notes are preserved locally and sync
 The Smart Continue feature helps users resume unfinished workflows without repeating completed steps.
 
 ## System Architecture
+![StateSync Continuum System Architecture](docs/system-architecture.png)
 
 ```mermaid
 flowchart TD
