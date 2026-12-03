@@ -362,18 +362,6 @@ StateSync Continuum aims to:
 
 Project screenshots, architecture documentation, and demonstration video will accompany the final hackathon submission.
 
-## AI Assistance and Third-Party Disclosure
-
-This project uses publicly available frameworks, libraries, development tools, and cloud services.
-
-ChatGPT assisted with development planning, code generation, debugging, security implementation, testing guidance, and documentation.
-
-The participant integrated the application, configured deployment, and performed the documented functional tests.
-
-The intelligent conflict resolution feature uses deterministic state-comparison logic rather than a trained AI model.
-
-No custom machine learning dataset or trained AI model is required.
-
 ## Development Timeline
 
 Initial prototyping and preparation were performed before the official hackathon build period. The project was subsequently extended with meaningful implementation improvements, production deployment, and functional validation.
