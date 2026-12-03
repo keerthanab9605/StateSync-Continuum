@@ -358,9 +358,33 @@ StateSync Continuum aims to:
 - Automated testing and monitoring.
 - Advanced state reconstruction for additional application types.
 
+
 ## Screenshots and Demonstration
 
-Project screenshots, architecture documentation, and demonstration video will accompany the final hackathon submission.
+### 1. Workspace Dashboard and Smart Resume Assistant
+
+Captures the user's editing context and provides intelligent workspace resumption.
+
+![Workspace Dashboard](docs/screenshots/dashboard.png)
+
+### 2. Secure Cloud Workspace
+
+Provides secure workspace access and cloud synchronization controls.
+
+![Secure Cloud Workspace](docs/screenshots/secure-workspace.png)
+
+### 3. Unfinished Workflow Recovery
+
+Supports multi-step workflow tracking and continuation of unfinished tasks.
+
+![Workflow Recovery](docs/screenshots/workflow-recovery.png)
+
+### 4. Project Editor and State Management
+
+Preserves unfinished drafts, workflow stages, selected components, and temporary budget calculations.
+
+![Project Editor](docs/screenshots/project-editor.png)
+
 
 ## Development Timeline
 
