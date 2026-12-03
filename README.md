@@ -385,7 +385,21 @@ Preserves unfinished drafts, workflow stages, selected components, and temporary
 
 ![Project Editor](docs/screenshots/project-editor.png)
 
+### 5. Project Demonstration Video
 
+The demonstration showcases the working functionality of
+StateSync Continuum across Mac and iPhone devices.
+
+- Intelligent state reconstruction
+- Smart Resume Assistant
+- Cross-device synchronization
+- Offline editing and recovery
+- Automatic and manual conflict resolution
+- Cloud checkpoints and state history
+- Secure role-based workspace permissions
+- Unfinished workflow recovery
+
+[▶ Watch the Project Demonstration Video](https://drive.google.com/drive/folders/1Fgm08y5jfY7TfycgJngXyi0mf3kEEFHJ?usp=share_link)
 ## Development Timeline
 
 Initial prototyping and preparation were performed before the official hackathon build period. The project was subsequently extended with meaningful implementation improvements, production deployment, and functional validation.
