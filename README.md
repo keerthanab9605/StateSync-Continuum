@@ -402,7 +402,9 @@ StateSync Continuum across Mac and iPhone devices.
 [▶ Watch the Project Demonstration Video](https://drive.google.com/drive/folders/1Fgm08y5jfY7TfycgJngXyi0mf3kEEFHJ?usp=share_link)
 ## Development Timeline
 
-Initial prototyping and preparation were performed before the official hackathon build period. The project was subsequently extended with meaningful implementation improvements, production deployment, and functional validation.
+## Development Timeline
+
+Initial prototyping and development were performed during the official SNH'26 hackathon period (1–6 December 2026). The project was subsequently enhanced through meaningful implementation improvements, production deployment, and functional validation.
 
 ## Author
 
